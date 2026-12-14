@@ -30,4 +30,4 @@ Agencies and freelancers managing client websites, and founders who want to know
 
 ---
 
-Made by Diamond Internet in the United Kingdom. See all our apps at [github.com/diamond-internet](https://github.com/diamond-internet).
+Made by Diamond Internet in the United Kingdom. See all our apps at [github.com/diamondinternet](https://github.com/diamondinternet).
